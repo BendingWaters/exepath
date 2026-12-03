@@ -33,11 +33,9 @@ const Hero = () => {
 
           {/* Subheading */}
           <p className="text-lg sm:text-xl text-gray-900 mb-12 max-w-2xl mx-auto leading-relaxed font-medium">
-            We are Pan-African execution and performance brand helping
-            individuals, startups, and businesses improve productivity,
-            strengthen execution, manage projects effectively, and achieve
-            sustainable growth through structure, systems, and strategic
-            advisory.
+            We help individuals achieve their goals, businesses organise for
+            growth, projects deliver successfully and organisations improve
+            performance through clarity, structure and effective execution.
           </p>
 
           {/* Buttons */}

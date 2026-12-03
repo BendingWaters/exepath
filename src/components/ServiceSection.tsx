@@ -24,6 +24,7 @@ const services = [
       "Performance Improvement",
     ],
     idealFor: ["Individuals", "Professionals", "Founders", "Teams"],
+    price: "₦10,000/month",
   },
   {
     number: "02",
@@ -41,6 +42,7 @@ const services = [
       "Workflow Optimization",
     ],
     idealFor: ["Startups", "SMEs", "Growing Businesses", "Teams"],
+    price: "₦25,000/month",
   },
   {
     number: "03",
@@ -64,6 +66,7 @@ const services = [
       "Project Teams",
       "Events & Initiatives",
     ],
+    price: "Starting at ₦50,000/month",
   },
   {
     number: "04",
@@ -86,6 +89,7 @@ const services = [
       "Organizations",
       "Growing Businesses",
     ],
+    price: "Starting at ₦100,000/month",
   },
 ];
 
@@ -270,6 +274,16 @@ const ServiceCard = ({
             ))}
           </ul>
         </div>
+      </div>
+
+      {/* Price */}
+      <div className="mt-8 pt-6 border-t border-gray-200/70">
+        <span className="block text-[11px] font-bold tracking-[0.15em] uppercase text-[#555555] mb-1">
+          Pricing
+        </span>
+        <p className="text-xl md:text-2xl font-black text-[#111111]">
+          {service.price}
+        </p>
       </div>
     </div>
   );

@@ -42,22 +42,9 @@ export default function AboutSection() {
       <section className="bg-[#0D0D0D] py-24 px-6">
         <div className="max-w-6xl mx-auto">
 
-          <span className="inline-block mb-6 rounded-full border border-[#FFD600]/30 bg-[#FFD600]/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-[#FFD600]">
+          <span className="inline-block mb-10 rounded-full border border-[#FFD600]/30 bg-[#FFD600]/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-[#FFD600]">
             About Us
           </span>
-
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-6 max-w-3xl">
-            The{" "}
-            <span className="text-[#FFD600]">Pan-African</span>{" "}
-            Execution &amp; Performance Brand
-          </h2>
-
-          <p className="text-gray-300 text-lg leading-relaxed max-w-3xl mb-16">
-            Exepath is a Pan-African execution and performance brand helping individuals,
-            startups, and businesses move from scattered effort to structured progress.
-            We deliver real, measurable results through accountability systems, productivity
-            frameworks, business growth strategy, and project management advisory.
-          </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {pillars.map(({ icon: Icon, title }) => (
